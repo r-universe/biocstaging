@@ -17,6 +17,9 @@
 [submodule "DgeaHeatmap"]
 	path = DgeaHeatmap
 	url = https://github.com/BiocStaging/DgeaHeatmap
+[submodule "DrugScreenExplorer"]
+	path = DrugScreenExplorer
+	url = https://github.com/BiocStaging/DrugScreenExplorer
 [submodule "GENCODEHub"]
 	path = GENCODEHub
 	url = https://github.com/BiocStaging/GENCODEHub
