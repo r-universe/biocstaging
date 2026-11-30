@@ -194,9 +194,6 @@
 [submodule "geneticumap"]
 	path = geneticumap
 	url = https://github.com/BiocStaging/geneticumap
-[submodule "hcocena"]
-	path = hcocena
-	url = https://github.com/BiocStaging/hcocena
 [submodule "hmagmaR"]
 	path = hmagmaR
 	url = https://github.com/BiocStaging/hmagmaR
