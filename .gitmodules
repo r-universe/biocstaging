@@ -11,9 +11,6 @@
 [submodule "CPTACdata"]
 	path = CPTACdata
 	url = https://github.com/BiocStaging/CPTACdata
-[submodule "DEP"]
-	path = DEP
-	url = https://github.com/BiocStaging/DEP
 [submodule "DgeaHeatmap"]
 	path = DgeaHeatmap
 	url = https://github.com/BiocStaging/DgeaHeatmap
@@ -83,9 +80,6 @@
 [submodule "PhiSpace"]
 	path = PhiSpace
 	url = https://github.com/BiocStaging/PhiSpace
-[submodule "PlantTxDbHub"]
-	path = PlantTxDbHub
-	url = https://github.com/BiocStaging/PlantTxDbHub
 [submodule "Protein2Tissue"]
 	path = Protein2Tissue
 	url = https://github.com/BiocStaging/Protein2Tissue
@@ -221,9 +215,6 @@
 [submodule "omicslog"]
 	path = omicslog
 	url = https://github.com/BiocStaging/omicslog
-[submodule "paweh"]
-	path = paweh
-	url = https://github.com/BiocStaging/paweh
 [submodule "pdactrace"]
 	path = pdactrace
 	url = https://github.com/BiocStaging/pdactrace
@@ -245,9 +236,6 @@
 [submodule "repli"]
 	path = repli
 	url = https://github.com/BiocStaging/repli
-[submodule "saintexpress"]
-	path = saintexpress
-	url = https://github.com/BiocStaging/saintexpress
 [submodule "scDonorAudit"]
 	path = scDonorAudit
 	url = https://github.com/BiocStaging/scDonorAudit
@@ -290,9 +278,6 @@
 [submodule "tewas"]
 	path = tewas
 	url = https://github.com/BiocStaging/tewas
-[submodule "thanatome"]
-	path = thanatome
-	url = https://github.com/BiocStaging/thanatome
 [submodule "tn5bias"]
 	path = tn5bias
 	url = https://github.com/BiocStaging/tn5bias
