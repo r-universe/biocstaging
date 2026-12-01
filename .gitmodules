@@ -143,9 +143,6 @@
 [submodule "cellpaintr"]
 	path = cellpaintr
 	url = https://github.com/BiocStaging/cellpaintr
-[submodule "conformeR"]
-	path = conformeR
-	url = https://github.com/BiocStaging/conformeR
 [submodule "consensusTADs"]
 	path = consensusTADs
 	url = https://github.com/BiocStaging/consensusTADs
@@ -251,9 +248,6 @@
 [submodule "sciNOME"]
 	path = sciNOME
 	url = https://github.com/BiocStaging/sciNOME
-[submodule "spatialLagGLM"]
-	path = spatialLagGLM
-	url = https://github.com/BiocStaging/spatialLagGLM
 [submodule "spbtest3"]
 	path = spbtest3
 	url = https://github.com/Bioconductor/spbtest3
