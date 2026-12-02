@@ -206,6 +206,9 @@
 [submodule "miREA"]
 	path = miREA
 	url = https://github.com/BiocStaging/miREA
+[submodule "omicidxr"]
+	path = omicidxr
+	url = https://github.com/BiocStaging/omicidxr
 [submodule "omicslog"]
 	path = omicslog
 	url = https://github.com/BiocStaging/omicslog
