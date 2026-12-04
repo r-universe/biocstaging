@@ -140,9 +140,6 @@
 [submodule "cascadeR"]
 	path = cascadeR
 	url = https://github.com/BiocStaging/cascadeR
-[submodule "cellpaintr"]
-	path = cellpaintr
-	url = https://github.com/BiocStaging/cellpaintr
 [submodule "consensusTADs"]
 	path = consensusTADs
 	url = https://github.com/BiocStaging/consensusTADs
