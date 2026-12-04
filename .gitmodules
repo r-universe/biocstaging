@@ -122,9 +122,6 @@
 [submodule "TweedSpot"]
 	path = TweedSpot
 	url = https://github.com/BiocStaging/TweedSpot
-[submodule "Tweedieverse"]
-	path = Tweedieverse
-	url = https://github.com/BiocStaging/Tweedieverse
 [submodule "basicBulk"]
 	path = basicBulk
 	url = https://github.com/BiocStaging/basicBulk
