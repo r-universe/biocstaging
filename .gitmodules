@@ -152,6 +152,9 @@
 [submodule "cpgdirectionData"]
 	path = cpgdirectionData
 	url = https://github.com/BiocStaging/cpgdirectionData
+[submodule "cytoGateR"]
+	path = cytoGateR
+	url = https://github.com/BiocStaging/cytoGateR
 [submodule "dmsa"]
 	path = dmsa
 	url = https://github.com/BiocStaging/dmsa
