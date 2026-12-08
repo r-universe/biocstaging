@@ -53,9 +53,6 @@
 [submodule "MetVAE"]
 	path = MetVAE
 	url = https://github.com/BiocStaging/MetVAE
-[submodule "MicroBioMeta"]
-	path = MicroBioMeta
-	url = https://github.com/BiocStaging/MicroBioMeta
 [submodule "MsBackendTimsTof"]
 	path = MsBackendTimsTof
 	url = https://github.com/BiocStaging/MsBackendTimsTof
