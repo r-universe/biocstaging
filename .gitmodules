@@ -101,6 +101,9 @@
 [submodule "STBench"]
 	path = STBench
 	url = https://github.com/BiocStaging/STBench
+[submodule "ScIGMA"]
+	path = ScIGMA
+	url = https://github.com/BiocStaging/ScIGMA
 [submodule "SegStability"]
 	path = SegStability
 	url = https://github.com/BiocStaging/SegStability
