@@ -173,6 +173,9 @@
 [submodule "fastPLS"]
 	path = fastPLS
 	url = https://github.com/BiocStaging/fastPLS
+[submodule "fourCprimeR"]
+	path = fourCprimeR
+	url = https://github.com/BiocStaging/fourCprimeR
 [submodule "fuzzyCell"]
 	path = fuzzyCell
 	url = https://github.com/BiocStaging/fuzzyCell
