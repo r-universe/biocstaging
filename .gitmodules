@@ -155,6 +155,9 @@
 [submodule "drugannotR"]
 	path = drugannotR
 	url = https://github.com/BiocStaging/drugannotR
+[submodule "embedome"]
+	path = embedome
+	url = https://github.com/BiocStaging/embedome
 [submodule "epiPortrait"]
 	path = epiPortrait
 	url = https://github.com/BiocStaging/epiPortrait
