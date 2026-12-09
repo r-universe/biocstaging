@@ -95,6 +95,9 @@
 [submodule "SACAT"]
 	path = SACAT
 	url = https://github.com/BiocStaging/SACAT
+[submodule "SNPSimulatoR"]
+	path = SNPSimulatoR
+	url = https://github.com/BiocStaging/SNPSimulatoR
 [submodule "SPAROscore"]
 	path = SPAROscore
 	url = https://github.com/BiocStaging/SPAROscore
