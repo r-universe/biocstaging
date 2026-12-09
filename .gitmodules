@@ -248,6 +248,9 @@
 [submodule "sciNOME"]
 	path = sciNOME
 	url = https://github.com/BiocStaging/sciNOME
+[submodule "spaSim3D"]
+	path = spaSim3D
+	url = https://github.com/BiocStaging/spaSim3D
 [submodule "spbtest3"]
 	path = spbtest3
 	url = https://github.com/Bioconductor/spbtest3
