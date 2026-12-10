@@ -197,9 +197,6 @@
 [submodule "homerViz"]
 	path = homerViz
 	url = https://github.com/BiocStaging/homerViz
-[submodule "looOmics"]
-	path = looOmics
-	url = https://github.com/BiocStaging/looOmics
 [submodule "loopcityData"]
 	path = loopcityData
 	url = https://github.com/BiocStaging/loopcityData
