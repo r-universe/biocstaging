@@ -236,9 +236,6 @@
 [submodule "scDonorAudit"]
 	path = scDonorAudit
 	url = https://github.com/BiocStaging/scDonorAudit
-[submodule "scGenePanel"]
-	path = scGenePanel
-	url = https://github.com/BiocStaging/scGenePanel
 [submodule "scMAGeCK"]
 	path = scMAGeCK
 	url = https://github.com/BiocStaging/scMAGeCK
