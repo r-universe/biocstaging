@@ -110,9 +110,6 @@
 [submodule "SegStability"]
 	path = SegStability
 	url = https://github.com/BiocStaging/SegStability
-[submodule "SpaMTP"]
-	path = SpaMTP
-	url = https://github.com/BiocStaging/SpaMTP
 [submodule "SpaMTPdb"]
 	path = SpaMTPdb
 	url = https://github.com/BiocStaging/SpaMTPdb
