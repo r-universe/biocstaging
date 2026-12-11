@@ -116,9 +116,6 @@
 [submodule "SwitchClass"]
 	path = SwitchClass
 	url = https://github.com/BiocStaging/SwitchClass
-[submodule "TweedSpot"]
-	path = TweedSpot
-	url = https://github.com/BiocStaging/TweedSpot
 [submodule "basicBulk"]
 	path = basicBulk
 	url = https://github.com/BiocStaging/basicBulk
