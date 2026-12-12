@@ -92,9 +92,6 @@
 [submodule "RscDRS"]
 	path = RscDRS
 	url = https://github.com/BiocStaging/RscDRS
-[submodule "SACAT"]
-	path = SACAT
-	url = https://github.com/BiocStaging/SACAT
 [submodule "SNPSimulatoR"]
 	path = SNPSimulatoR
 	url = https://github.com/BiocStaging/SNPSimulatoR
