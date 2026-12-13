@@ -86,6 +86,9 @@
 [submodule "RGenEDA"]
 	path = RGenEDA
 	url = https://github.com/BiocStaging/RGenEDA
+[submodule "RNAmel"]
+	path = RNAmel
+	url = https://github.com/BiocStaging/RNAmel
 [submodule "Ropenbabel"]
 	path = Ropenbabel
 	url = https://github.com/BiocStaging/Ropenbabel
