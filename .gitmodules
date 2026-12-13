@@ -179,6 +179,9 @@
 [submodule "geneticumap"]
 	path = geneticumap
 	url = https://github.com/BiocStaging/geneticumap
+[submodule "glyexp"]
+	path = glyexp
+	url = https://github.com/BiocStaging/glyexp
 [submodule "hmagmaR"]
 	path = hmagmaR
 	url = https://github.com/BiocStaging/hmagmaR
