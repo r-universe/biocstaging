@@ -191,6 +191,9 @@
 [submodule "homerViz"]
 	path = homerViz
 	url = https://github.com/BiocStaging/homerViz
+[submodule "huGSVspliceR"]
+	path = huGSVspliceR
+	url = https://github.com/BiocStaging/huGSVspliceR
 [submodule "loopcityData"]
 	path = loopcityData
 	url = https://github.com/BiocStaging/loopcityData
