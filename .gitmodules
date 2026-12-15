@@ -38,6 +38,9 @@
 [submodule "HaploBreedR"]
 	path = HaploBreedR
 	url = https://github.com/BiocStaging/HaploBreedR
+[submodule "JumbleCNV"]
+	path = JumbleCNV
+	url = https://github.com/BiocStaging/JumbleCNV
 [submodule "KODAMA"]
 	path = KODAMA
 	url = https://github.com/BiocStaging/KODAMA
