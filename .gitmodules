@@ -131,9 +131,6 @@
 [submodule "bppg"]
 	path = bppg
 	url = https://github.com/BiocStaging/bppg
-[submodule "cascadeR"]
-	path = cascadeR
-	url = https://github.com/BiocStaging/cascadeR
 [submodule "consensusTADs"]
 	path = consensusTADs
 	url = https://github.com/BiocStaging/consensusTADs
