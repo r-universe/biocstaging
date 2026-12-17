@@ -170,9 +170,6 @@
 [submodule "fuzzyCell"]
 	path = fuzzyCell
 	url = https://github.com/BiocStaging/fuzzyCell
-[submodule "geneSetSimplifyR"]
-	path = geneSetSimplifyR
-	url = https://github.com/BiocStaging/geneSetSimplifyR
 [submodule "geneticumap"]
 	path = geneticumap
 	url = https://github.com/BiocStaging/geneticumap
