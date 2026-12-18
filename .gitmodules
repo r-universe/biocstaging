@@ -8,9 +8,6 @@
 [submodule "CDEnrich"]
 	path = CDEnrich
 	url = https://github.com/BiocStaging/CDEnrich
-[submodule "CPTACdata"]
-	path = CPTACdata
-	url = https://github.com/BiocStaging/CPTACdata
 [submodule "DgeaHeatmap"]
 	path = DgeaHeatmap
 	url = https://github.com/BiocStaging/DgeaHeatmap
