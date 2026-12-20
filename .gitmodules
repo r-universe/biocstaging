@@ -50,6 +50,9 @@
 [submodule "MacrophageFramework"]
 	path = MacrophageFramework
 	url = https://github.com/BiocStaging/MacrophageFramework
+[submodule "MastroLab"]
+	path = MastroLab
+	url = https://github.com/BiocStaging/MastroLab
 [submodule "MetVAE"]
 	path = MetVAE
 	url = https://github.com/BiocStaging/MetVAE
