@@ -8,6 +8,9 @@
 [submodule "CDEnrich"]
 	path = CDEnrich
 	url = https://github.com/BiocStaging/CDEnrich
+[submodule "CRISPRBaCoN"]
+	path = CRISPRBaCoN
+	url = https://github.com/BiocStaging/CRISPRBaCoN
 [submodule "DgeaHeatmap"]
 	path = DgeaHeatmap
 	url = https://github.com/BiocStaging/DgeaHeatmap
@@ -191,6 +194,9 @@
 [submodule "mdclust"]
 	path = mdclust
 	url = https://github.com/BiocStaging/mdclust
+[submodule "obor"]
+	path = obor
+	url = https://github.com/BiocStaging/obor
 [submodule "omicidxr"]
 	path = omicidxr
 	url = https://github.com/BiocStaging/omicidxr
