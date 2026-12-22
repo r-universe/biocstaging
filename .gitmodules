@@ -173,9 +173,6 @@
 [submodule "fuzzyCell"]
 	path = fuzzyCell
 	url = https://github.com/BiocStaging/fuzzyCell
-[submodule "geneticumap"]
-	path = geneticumap
-	url = https://github.com/BiocStaging/geneticumap
 [submodule "glyexp"]
 	path = glyexp
 	url = https://github.com/BiocStaging/glyexp
