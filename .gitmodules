@@ -140,6 +140,9 @@
 [submodule "cytoGateR"]
 	path = cytoGateR
 	url = https://github.com/BiocStaging/cytoGateR
+[submodule "deepbatch"]
+	path = deepbatch
+	url = https://github.com/BiocStaging/deepbatch
 [submodule "dmsa"]
 	path = dmsa
 	url = https://github.com/BiocStaging/dmsa
