@@ -263,3 +263,6 @@
 [submodule "tn5bias"]
 	path = tn5bias
 	url = https://github.com/BiocStaging/tn5bias
+[submodule "unidecr"]
+	path = unidecr
+	url = https://github.com/BiocStaging/unidecr
