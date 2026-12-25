@@ -137,6 +137,9 @@
 [submodule "cpgdirectionData"]
 	path = cpgdirectionData
 	url = https://github.com/BiocStaging/cpgdirectionData
+[submodule "cyRAVEN"]
+	path = cyRAVEN
+	url = https://github.com/BiocStaging/cyRAVEN
 [submodule "cytoGateR"]
 	path = cytoGateR
 	url = https://github.com/BiocStaging/cytoGateR
