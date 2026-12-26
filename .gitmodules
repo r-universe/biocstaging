@@ -188,6 +188,9 @@
 [submodule "homerViz"]
 	path = homerViz
 	url = https://github.com/BiocStaging/homerViz
+[submodule "igvShinyChat"]
+	path = igvShinyChat
+	url = https://github.com/BiocStaging/igvShinyChat
 [submodule "loopcityData"]
 	path = loopcityData
 	url = https://github.com/BiocStaging/loopcityData
