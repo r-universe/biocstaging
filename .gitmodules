@@ -20,6 +20,9 @@
 [submodule "GENCODEHub"]
 	path = GENCODEHub
 	url = https://github.com/BiocStaging/GENCODEHub
+[submodule "GLMMSA"]
+	path = GLMMSA
+	url = https://github.com/BiocStaging/GLMMSA
 [submodule "GO.ddb"]
 	path = GO.ddb
 	url = https://github.com/BiocStaging/GO.ddb
