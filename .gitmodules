@@ -68,6 +68,9 @@
 [submodule "MultiOmicsCancer"]
 	path = MultiOmicsCancer
 	url = https://github.com/BiocStaging/MultiOmicsCancer
+[submodule "NGFFBridge"]
+	path = NGFFBridge
+	url = https://github.com/BiocStaging/NGFFBridge
 [submodule "OmicsChrono"]
 	path = OmicsChrono
 	url = https://github.com/BiocStaging/OmicsChrono
