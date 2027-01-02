@@ -113,6 +113,9 @@
 [submodule "SPAROscore"]
 	path = SPAROscore
 	url = https://github.com/BiocStaging/SPAROscore
+[submodule "SPIAT3D"]
+	path = SPIAT3D
+	url = https://github.com/BiocStaging/SPIAT3D
 [submodule "STBench"]
 	path = STBench
 	url = https://github.com/BiocStaging/STBench
